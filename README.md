@@ -1,19 +1,22 @@
-# PRODIGY_DS_01 - Data Visualization
+# PRODIGY_DS_02 - Data Cleaning and EDA
 
 ## Objective
-To visualize population distribution using real-world dataset.
+Perform data cleaning and exploratory data analysis on Titanic dataset.
 
 ## Dataset
-World Population Dataset (Prodigy InfoTech)
+Titanic Dataset (train.csv)
 
 ## Tools Used
 - Python
 - Pandas
 - Matplotlib
 
-## Visualizations
-- Histogram of Population Distribution
-- Bar Chart of Top 10 Countries by Population
+## Steps Performed
+- Handled missing values (Age, Embarked)
+- Dropped unnecessary column (Cabin)
+- Performed data visualization
 
-## Conclusion
-The analysis shows how population is distributed globally and highlights the most populated countries.
+## Insights
+- Females have higher survival rate
+- First class passengers survived more
+- Age distribution varies across passengers
